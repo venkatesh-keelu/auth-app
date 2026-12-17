@@ -1,4 +1,5 @@
 import React, { useState, useEffect } from 'react';
+import { SpeedInsights } from '@vercel/speed-insights/react';
 
 // API Configuration - Uses relative path in development (proxied by Vite) or env var in production
 const API_BASE_URL = import.meta.env.VITE_API_BASE_URL || '';
@@ -323,6 +324,7 @@ export default function App() {
 
         </div>
       </div>
+      <SpeedInsights />
     </div>
   );
 }
